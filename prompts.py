@@ -18,9 +18,7 @@ from custom_logger import (
 
 
 
-os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "config/aiml-365220-b6aec5dba4a2.json"
-vertexai.init(project="aiml-365220", location="us-central1")
-model = GenerativeModel("gemini-2.0-flash-001")
+
 
 def classify_query(doctors_query):
     try:
@@ -749,7 +747,7 @@ def generate_response(prompt):
         log_error("Error generating response:", e)
            
 def generate_response_v2(prompt):
-    os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "config/aiml-365220-b6aec5dba4a2.json"
+    
     
     client = genai.Client(
         vertexai=True,

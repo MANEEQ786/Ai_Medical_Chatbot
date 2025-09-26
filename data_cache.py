@@ -4,13 +4,7 @@ import redis
 from fastapi import HTTPException
 from querys import get_all_patient_data
 
-# Redis configuration
-redis_client = redis.Redis(
-    host='10.20.35.71', 
-    port=6379, 
-    password='mtbc@123!', 
-    decode_responses=True
-)
+
 
 from custom_logger import (
     log_info,
