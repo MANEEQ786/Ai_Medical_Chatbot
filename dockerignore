@@ -1,0 +1,41 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+.env/
+*.env
+
+# Ignore IDE and editor files
+.vscode/
+*.swp
+.idea/
+*.iml
+
+# Ignore logs and temporary files
+logs/
+*.log
+*.out
+*.err
+
+# Ignore Docker artifacts
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# Ignore dependency caches
+pip-wheel-metadata/
+pip-log.txt
+
+# Ignore database files (if any)
+*.sqlite3
+*.db
+
+# Ignore test-related files
+tests/__pycache__/
+.coverage
+htmlcov/
+pytest_cache/
